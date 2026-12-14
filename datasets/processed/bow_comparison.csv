@@ -1,0 +1,9 @@
+Technique,Documents,Features
+Frequency BoW,5572,8834
+Binary BoW,5572,8834
+Unigram BoW,5572,8834
+Bigram BoW,5572,41250
+Trigram BoW,5572,53792
+Combined N-gram,5572,103876
+Limited Vocabulary,5572,1000
+Filtered Vocabulary,5572,3000

@@ -1,0 +1,8 @@
+Method,Documents,Features
+Default TF-IDF,5572,8834
+Unigram TF-IDF,5572,8834
+Bigram TF-IDF,5572,41250
+Unigram + Bigram,5572,50084
+Limited TF-IDF,5572,1000
+Filtered TF-IDF,5572,4155
+Sublinear TF-IDF,5572,8834

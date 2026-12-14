@@ -1,0 +1,29 @@
+# SMS-GUARDIAN - packages for ALL notebooks (01 to 13)
+# Developed with Python 3.13 on Windows.
+#
+# Every version below is the one installed in the author's environment
+# (taken from `pip freeze`), so the notebooks and the saved model run as published.
+
+# Data and maths
+numpy==2.3.3
+pandas==3.0.3
+scipy==1.18.1
+
+# Machine learning
+scikit-learn==1.9.0
+joblib==1.6.0
+
+# NLP
+nltk==3.10.4
+gensim==4.4.0
+
+# Plots
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# Notebooks
+ipykernel==6.30.1
+jupyterlab==4.4.9
+
+# Web app (13_Deployment)
+streamlit==1.68.0

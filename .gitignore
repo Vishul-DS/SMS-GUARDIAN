@@ -1,0 +1,30 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---------- Virtual environments and secrets ----------
+.venv/
+venv/
+env/
+.env
+
+# ---------- Editor and operating system ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Trained models ----------
+# They are large, and notebooks 06 to 11 recreate them.
+*.pkl
+*.joblib
+*.model
+*.npy
+
+# ...except the small pipeline (about 130 KB) that the web app needs.
+!13_Deployment/model/spam_guardian_pipeline.pkl
+
+# ---------- Large generated files ----------
+# Word2Vec embeddings of every message (one CSV per model)
+08_Word_Embeddings/outputs/*_sms_embeddings.csv

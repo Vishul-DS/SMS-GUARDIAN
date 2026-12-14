@@ -1,0 +1,164 @@
+Model,Message,Actual,Predicted,Error_Type
+BoW Naive Bayes,alright i have a new goal now,0,1,False Positive
+BoW Naive Bayes,can u get pic msgs to your phone?,0,1,False Positive
+BoW Naive Bayes,"we have sent jd for customer service cum accounts executive to ur mail id, for details contact us",0,1,False Positive
+BoW Naive Bayes,idea will soon get converted to live,0,1,False Positive
+BoW Naive Bayes,what is your account number?,0,1,False Positive
+BoW Logistic Regression,k.u also dont msg or reply to his msg.,0,1,False Positive
+BoW Logistic Regression,i got a call from a landline number. . . i am asked to come to anna nagar . . . i will go in the afternoon,0,1,False Positive
+BoW Logistic Regression,i got a call from a landline number. . . i am asked to come to anna nagar . . . i will go in the afternoon,0,1,False Positive
+BoW Decision Tree,"god asked, what is forgiveness? a little child gave lovely reply, it is d wonderful fruit that a tree gives when it is being hurt by a stone. good night.",0,1,False Positive
+BoW Decision Tree,only if you promise your getting out as soon as you can. and youll text me in the morning to let me know you made it in ok.,0,1,False Positive
+BoW Decision Tree,cheers for callin EMAILTOKEN culdnt talkbut i wannatell u details later wenwecan chat properly x,0,1,False Positive
+BoW Decision Tree,hi petey!noim ok just wanted 2 chat coz avent spoken 2 u 4 a long timehope ur doin EMAILTOKEN good nit at js love ya am.x,0,1,False Positive
+BoW Decision Tree,this is ur face test  1 2 3 4 5 6 7 8 9 ltgt  select any number i will tell ur face astrology. am waiting. quick reply.,0,1,False Positive
+BoW Decision Tree,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+BoW Decision Tree,"aight i have been set free, think you could text me blakes address? it occurs to me i am not quite as sure what i am doing as i thought i was",0,1,False Positive
+BoW Decision Tree,this single single answers are we fighting? plus i said am broke and you didnt reply,0,1,False Positive
+BoW Decision Tree,aiyo cos i sms  then  neva reply so i wait 4  to reply lar. i tot  havent finish ur lab wat.,0,1,False Positive
+BoW Decision Tree,thankyou so much for the call. i appreciate your care.,0,1,False Positive
+BoW Decision Tree,"sun cant come to earth but send luv as rays. cloud cant come to river but send luv as rain. i cant come to meet u, but can send my care as msg to u. gud evng",0,1,False Positive
+BoW Decision Tree,yes but can we meet in town cos will go to gep and then home. you could text at bus stop. and do not worry we will have finished by march  ish!,0,1,False Positive
+BoW Decision Tree,"oh! shit, i thought that was your trip! loooooool . that just makes so much more sense now . grins and the sofa reference was . the sleep on a couch link you sent me . wasnt that how you went on your trip ? oh . and didnt your babe go with you for that celebration with your rents?",0,1,False Positive
+BoW Decision Tree,ok. the theory test? when are  going to book? i think it is on 21 may. coz thought wanna go out with jiayin. but she isnt free,0,1,False Positive
+BoW Decision Tree,ok. ur typical reply.,0,1,False Positive
+BoW Decision Tree,i have sent my wife your text. after we buy them shell tell you what to do. so just relax. we should go get them this wkend.,0,1,False Positive
+BoW Decision Tree,happy new year my dear brother. i really do miss you. just got your number and decided to send you this text wishing you only happiness. abiola,0,1,False Positive
+BoW Decision Tree,sounds better than my evening im just doing my costume. im not sure what time i finish tomorrow but i will txt you at the end.,0,1,False Positive
+BoW Decision Tree,i think you should go the honesty road. call the bank tomorrow. its the tough decisions that make us great people.,0,1,False Positive
+BoW Decision Tree,great escape. i fancy the bridge but needs her lager. see you tomo,0,1,False Positive
+BoW Random Forest,k.u also dont msg or reply to his msg.,0,1,False Positive
+BoW SVM,alright i have a new goal now,0,1,False Positive
+BoW SVM,aiyo cos i sms  then  neva reply so i wait 4  to reply lar. i tot  havent finish ur lab wat.,0,1,False Positive
+BoW SVM,i called and said all to himthen he have to choose this future.,0,1,False Positive
+BoW SVM,this message is from a great doctor in india 1 do not drink appy fizz. it contains cancer causing age,0,1,False Positive
+TF-IDF Naive Bayes,"we have sent jd for customer service cum accounts executive to ur mail id, for details contact us",0,1,False Positive
+TF-IDF Logistic Regression,alright i have a new goal now,0,1,False Positive
+TF-IDF Logistic Regression,hi kindly give us back our documents which we submitted for loan from stapati,0,1,False Positive
+TF-IDF Logistic Regression,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+TF-IDF Logistic Regression,and hes apparently bffs with carly quick now,0,1,False Positive
+TF-IDF Logistic Regression,k.u also dont msg or reply to his msg.,0,1,False Positive
+TF-IDF Logistic Regression,can u get pic msgs to your phone?,0,1,False Positive
+TF-IDF Logistic Regression,ok. ur typical reply.,0,1,False Positive
+TF-IDF Logistic Regression,if india win or level series means this is record,0,1,False Positive
+TF-IDF Logistic Regression,"we have sent jd for customer service cum accounts executive to ur mail id, for details contact us",0,1,False Positive
+TF-IDF Logistic Regression,i got a call from a landline number. . . i am asked to come to anna nagar . . . i will go in the afternoon,0,1,False Positive
+TF-IDF Logistic Regression,we are pleased to inform that your application for airtel broadband is processed successfully. your installation will happen within 3 days.,0,1,False Positive
+TF-IDF Logistic Regression,i got a call from a landline number. . . i am asked to come to anna nagar . . . i will go in the afternoon,0,1,False Positive
+TF-IDF Decision Tree,"god asked, what is forgiveness? a little child gave lovely reply, it is d wonderful fruit that a tree gives when it is being hurt by a stone. good night.",0,1,False Positive
+TF-IDF Decision Tree,"funny fact nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife natural disasters just happens",0,1,False Positive
+TF-IDF Decision Tree,what is your record for one night?,0,1,False Positive
+TF-IDF Decision Tree,hi petey!noim ok just wanted 2 chat coz avent spoken 2 u 4 a long timehope ur doin EMAILTOKEN good nit at js love ya am.x,0,1,False Positive
+TF-IDF Decision Tree,what your plan for pongal?,0,1,False Positive
+TF-IDF Decision Tree,yup. i havent been there before. you want to go for the yoga? i can call up to book,0,1,False Positive
+TF-IDF Decision Tree,this is ur face test  1 2 3 4 5 6 7 8 9 ltgt  select any number i will tell ur face astrology. am waiting. quick reply.,0,1,False Positive
+TF-IDF Decision Tree,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+TF-IDF Decision Tree,this single single answers are we fighting? plus i said am broke and you didnt reply,0,1,False Positive
+TF-IDF Decision Tree,k.u also dont msg or reply to his msg.,0,1,False Positive
+TF-IDF Decision Tree,thankyou so much for the call. i appreciate your care.,0,1,False Positive
+TF-IDF Decision Tree,"i sent my scores to sophas and i had to do secondary application for a few schools. i think if you are thinking of applying, do a research on cost also. contact joke ogunrinde, her school is one me the less expensive ones",0,1,False Positive
+TF-IDF Decision Tree,i called and said all to himthen he have to choose this future.,0,1,False Positive
+TF-IDF Decision Tree,"honey, can you pls find out how much they sell predicte in nigeria. and how many times can it be used. its very important to have a reply before monday",0,1,False Positive
+TF-IDF Decision Tree,have you ever had one foot before?,0,1,False Positive
+TF-IDF Decision Tree,i not free today i haf 2 pick my parents up tonite.,0,1,False Positive
+TF-IDF Decision Tree,i have sent my wife your text. after we buy them shell tell you what to do. so just relax. we should go get them this wkend.,0,1,False Positive
+TF-IDF Decision Tree,sounds better than my evening im just doing my costume. im not sure what time i finish tomorrow but i will txt you at the end.,0,1,False Positive
+TF-IDF Decision Tree,hey. very inconvenient for your sis a not huh?,0,1,False Positive
+TF-IDF Decision Tree,i think you should go the honesty road. call the bank tomorrow. its the tough decisions that make us great people.,0,1,False Positive
+TF-IDF Decision Tree,havent stuck at orchard in my dads car. going 4 dinner now. u leh? so r they free tonight?,0,1,False Positive
+TF-IDF Decision Tree,we are pleased to inform that your application for airtel broadband is processed successfully. your installation will happen within 3 days.,0,1,False Positive
+TF-IDF Decision Tree,great escape. i fancy the bridge but needs her lager. see you tomo,0,1,False Positive
+TF-IDF Decision Tree,ah poop. looks like ill prob have to send in my laptop to get fixed cuz it has a gpu problem,0,1,False Positive
+TF-IDF Decision Tree,oh thats late! well have a good night and i will give u a call tomorrow. iam now going to go to sleep night night,0,1,False Positive
+TF-IDF SVM,alright i have a new goal now,0,1,False Positive
+TF-IDF SVM,babe ? i lost you .,0,1,False Positive
+TF-IDF SVM,can u get pic msgs to your phone?,0,1,False Positive
+TF-IDF SVM,this message is from a great doctor in india 1 do not drink appy fizz. it contains cancer causing age,0,1,False Positive
+TF-IDF SVM,ok. ur typical reply.,0,1,False Positive
+CBOW Logistic Regression,as per your request melle melle oru minnaminunginte nurungu vettam has been set as your callertune for all callers. press 9 to copy your friends callertune,0,1,False Positive
+CBOW Logistic Regression,7 wonders in my world 7th you 6th ur style 5th ur smile 4th ur personality 3rd ur nature 2nd ur sms and 1st ur lovely friendship. good morning dear,0,1,False Positive
+CBOW Logistic Regression,"funny fact nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife natural disasters just happens",0,1,False Positive
+CBOW Logistic Regression,1s finish meeting call me.,0,1,False Positive
+CBOW Logistic Regression,yes fine,0,1,False Positive
+CBOW Logistic Regression,"madam,regret EMAILTOKEN receive a reference check from dlf EMAILTOKEN be EMAILTOKEN,rakhesh,kerala.",0,1,False Positive
+CBOW Logistic Regression,as per your request maangalyam alaipayuthe has been set as your callertune for all callers. press 9 to copy your friends callertune,0,1,False Positive
+CBOW Logistic Regression,hi kindly give us back our documents which we submitted for loan from stapati,0,1,False Positive
+CBOW Logistic Regression,gd luck 4 ur exams,0,1,False Positive
+CBOW Logistic Regression,dear we are going to our rubber place,0,1,False Positive
+CBOW Logistic Regression,what your plan for pongal?,0,1,False Positive
+CBOW Logistic Regression,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+CBOW Logistic Regression,just buy a pizza. meat lovers or supreme. u get to pick.,0,1,False Positive
+CBOW Logistic Regression,"sir goodmorning, once free call me.",0,1,False Positive
+CBOW Logistic Regression,"hi frnd, which is best way to avoid missunderstding wit our beloved ones?",0,1,False Positive
+CBOW Logistic Regression,k.u also dont msg or reply to his msg.,0,1,False Positive
+CBOW Logistic Regression,send me your id and password,0,1,False Positive
+CBOW Logistic Regression,"velly good, yes please!",0,1,False Positive
+CBOW Logistic Regression,"hello, as per request from ltgt rs.5 has been transfered to you",0,1,False Positive
+CBOW Logistic Regression,can u get pic msgs to your phone?,0,1,False Positive
+CBOW Logistic Regression,please attend the phone,0,1,False Positive
+CBOW Logistic Regression,sir send to group mail check it.,0,1,False Positive
+CBOW Logistic Regression,call me when you get the chance plz lt3,0,1,False Positive
+CBOW Logistic Regression,this message is from a great doctor in india 1 do not drink appy fizz. it contains cancer causing age,0,1,False Positive
+CBOW Logistic Regression,shall i send that exe to your mail id.,0,1,False Positive
+CBOW Logistic Regression,if india win or level series means this is record,0,1,False Positive
+CBOW Logistic Regression,pls pls find out from aunt nike.,0,1,False Positive
+CBOW Logistic Regression,bbq this sat at mine from 6ish. ur welcome 2 come,0,1,False Positive
+CBOW Logistic Regression,thanks honey. have a great day.,0,1,False Positive
+CBOW Logistic Regression,7 wonders in my world 7th you 6th ur style 5th ur smile 4th ur personality 3rd ur nature 2nd ur sms and 1st ur lovely friendship. good morning dear,0,1,False Positive
+CBOW Logistic Regression,get ready to put on your excellent sub face,0,1,False Positive
+CBOW Logistic Regression,you see the requirements please,0,1,False Positive
+CBOW Logistic Regression,"we have sent jd for customer service cum accounts executive to ur mail id, for details contact us",0,1,False Positive
+CBOW Logistic Regression,i sent lanre fakeyes eckankar details to the mail box,0,1,False Positive
+CBOW Logistic Regression,our prasanth ettans mother passed away last night. just pray for her and family.,0,1,False Positive
+CBOW Logistic Regression,whats ur pin?,0,1,False Positive
+CBOW Logistic Regression,please ask mummy to call father,0,1,False Positive
+CBOW Logistic Regression,we can go 4 e normal pilates after our intro.,0,1,False Positive
+CBOW Logistic Regression,"sir, waiting for your mail.",0,1,False Positive
+CBOW Logistic Regression,7 wonders in my world 7th you 6th ur style 5th ur smile 4th ur personality 3rd ur nature 2nd ur sms and 1st ur lovely friendship. good morning dear,0,1,False Positive
+CBOW Logistic Regression,what is your account number?,0,1,False Positive
+CBOW Logistic Regression,"this is one of the days you have a billion classes, right?",0,1,False Positive
+CBOW Logistic Regression,university of southern california.,0,1,False Positive
+CBOW Logistic Regression,send to someone else,0,1,False Positive
+CBOW Logistic Regression,have you been practising your curtsey?,0,1,False Positive
+CBOW Logistic Regression,prepare to be pounded every night.,0,1,False Positive
+CBOW Random Forest,hi kindly give us back our documents which we submitted for loan from stapati,0,1,False Positive
+CBOW Random Forest,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+CBOW Random Forest,"sir goodmorning, once free call me.",0,1,False Positive
+CBOW Random Forest,k.u also dont msg or reply to his msg.,0,1,False Positive
+CBOW Random Forest,"velly good, yes please!",0,1,False Positive
+CBOW Random Forest,"hello, as per request from ltgt rs.5 has been transfered to you",0,1,False Positive
+CBOW Random Forest,please attend the phone,0,1,False Positive
+CBOW Random Forest,if india win or level series means this is record,0,1,False Positive
+CBOW Random Forest,pls pls find out from aunt nike.,0,1,False Positive
+CBOW Random Forest,bbq this sat at mine from 6ish. ur welcome 2 come,0,1,False Positive
+CBOW Random Forest,our prasanth ettans mother passed away last night. just pray for her and family.,0,1,False Positive
+CBOW Random Forest,please ask mummy to call father,0,1,False Positive
+Skip-gram Logistic Regression,as per your request melle melle oru minnaminunginte nurungu vettam has been set as your callertune for all callers. press 9 to copy your friends callertune,0,1,False Positive
+Skip-gram Logistic Regression,yes fine,0,1,False Positive
+Skip-gram Logistic Regression,i have lost 10 kilos as of today!,0,1,False Positive
+Skip-gram Logistic Regression,"madam,regret EMAILTOKEN receive a reference check from dlf EMAILTOKEN be EMAILTOKEN,rakhesh,kerala.",0,1,False Positive
+Skip-gram Logistic Regression,pete can you please ring meive hardly gotany credit,0,1,False Positive
+Skip-gram Logistic Regression,as per your request maangalyam alaipayuthe has been set as your callertune for all callers. press 9 to copy your friends callertune,0,1,False Positive
+Skip-gram Logistic Regression,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+Skip-gram Logistic Regression,"sir goodmorning, once free call me.",0,1,False Positive
+Skip-gram Logistic Regression,do u noe how 2 send files between 2 computers?,0,1,False Positive
+Skip-gram Logistic Regression,k.u also dont msg or reply to his msg.,0,1,False Positive
+Skip-gram Logistic Regression,surely result will offer,0,1,False Positive
+Skip-gram Logistic Regression,"velly good, yes please!",0,1,False Positive
+Skip-gram Logistic Regression,"hello, as per request from ltgt rs.5 has been transfered to you",0,1,False Positive
+Skip-gram Logistic Regression,can u get pic msgs to your phone?,0,1,False Positive
+Skip-gram Logistic Regression,this message is from a great doctor in india 1 do not drink appy fizz. it contains cancer causing age,0,1,False Positive
+Skip-gram Logistic Regression,if india win or level series means this is record,0,1,False Positive
+Skip-gram Logistic Regression,pls pls find out from aunt nike.,0,1,False Positive
+Skip-gram Logistic Regression,get ready to put on your excellent sub face,0,1,False Positive
+Skip-gram Logistic Regression,"we have sent jd for customer service cum accounts executive to ur mail id, for details contact us",0,1,False Positive
+Skip-gram Logistic Regression,i sent lanre fakeyes eckankar details to the mail box,0,1,False Positive
+Skip-gram Logistic Regression,also andros ice etc etc,0,1,False Positive
+Skip-gram Logistic Regression,prepare to be pleasured,0,1,False Positive
+Skip-gram Logistic Regression,please ask mummy to call father,0,1,False Positive
+Skip-gram Logistic Regression,idea will soon get converted to live,0,1,False Positive
+Skip-gram Logistic Regression,send to someone else,0,1,False Positive
+Skip-gram Logistic Regression,have you been practising your curtsey?,0,1,False Positive
+Skip-gram Logistic Regression,prepare to be pounded every night.,0,1,False Positive
+Skip-gram Random Forest,hi.technical EMAILTOKEN assistance to us customer through call and email,0,1,False Positive
+Skip-gram Random Forest,please ask mummy to call father,0,1,False Positive

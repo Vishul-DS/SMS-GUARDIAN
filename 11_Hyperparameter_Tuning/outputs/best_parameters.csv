@@ -1,0 +1,15 @@
+Model,Best_Parameters
+TF-IDF SVM,{'classifier__C': 1}
+TF-IDF Logistic Regression,{'classifier__C': 10}
+BoW Logistic Regression,{'classifier__C': 100}
+Skip-gram Random Forest,"{'max_depth': None, 'min_samples_split': 5, 'n_estimators': 100}"
+BoW Naive Bayes,{'classifier__alpha': 1.0}
+TF-IDF Random Forest,"{'classifier__n_estimators': 100, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 2, 'classifier__max_depth': 40}"
+BoW Random Forest,"{'classifier__n_estimators': 200, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 2, 'classifier__max_depth': 40}"
+BoW SVM,{'classifier__C': 0.1}
+TF-IDF Naive Bayes,{'classifier__alpha': 0.1}
+CBOW Random Forest,"{'max_depth': None, 'min_samples_split': 5, 'n_estimators': 200}"
+Skip-gram Logistic Regression,{'C': 1}
+TF-IDF Decision Tree,"{'classifier__max_depth': 30, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 5}"
+BoW Decision Tree,"{'classifier__max_depth': 30, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 2}"
+CBOW Logistic Regression,{'C': 10}

@@ -1,0 +1,223 @@
+Model,Message,Actual,Predicted,Error_Type
+BoW Naive Bayes,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+BoW Naive Bayes,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+BoW Naive Bayes,ringtoneking 84484,1,0,False Negative
+BoW Naive Bayes,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+BoW Naive Bayes,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+BoW Naive Bayes,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+BoW Naive Bayes,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+BoW Naive Bayes,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+BoW Naive Bayes,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+BoW Naive Bayes,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+BoW Naive Bayes,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+BoW Naive Bayes,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+BoW Naive Bayes,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+BoW Naive Bayes,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+BoW Naive Bayes,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+BoW Naive Bayes,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+BoW Naive Bayes,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+BoW Logistic Regression,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+BoW Logistic Regression,ringtoneking 84484,1,0,False Negative
+BoW Logistic Regression,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+BoW Logistic Regression,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+BoW Logistic Regression,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+BoW Logistic Regression,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+BoW Logistic Regression,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+BoW Logistic Regression,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+BoW Logistic Regression,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+BoW Logistic Regression,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+BoW Logistic Regression,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+BoW Logistic Regression,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+BoW Logistic Regression,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+BoW Decision Tree,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+BoW Decision Tree,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+BoW Decision Tree,ringtoneking 84484,1,0,False Negative
+BoW Decision Tree,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+BoW Decision Tree,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+BoW Decision Tree,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+BoW Decision Tree,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+BoW Decision Tree,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+BoW Decision Tree,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+BoW Decision Tree,wanna have a laugh? try chitchat on your mobile now! logon by txting the word chat and send it to no 8883 cm po box 4217 london w1a 6zf 16 118pmsg rcvd,1,0,False Negative
+BoW Decision Tree,mobile club choose any of the top quality items for your mobile. 7cfca1a,1,0,False Negative
+BoW Decision Tree,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+BoW Decision Tree,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+BoW Decision Tree,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+BoW Decision Tree,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+BoW Decision Tree,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+BoW Random Forest,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+BoW Random Forest,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+BoW Random Forest,ringtoneking 84484,1,0,False Negative
+BoW Random Forest,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+BoW Random Forest,"rock yr chik. get 100s of filthy films xxx pics on yr phone now. rply filth to 69669. saristar ltd, e14 9yt 08701752560. 450p per 5 days. stop2 cancel",1,0,False Negative
+BoW Random Forest,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+BoW Random Forest,bought one ringtone and now getting texts costing 3 pound offering more tones etc,1,0,False Negative
+BoW Random Forest,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+BoW Random Forest,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+BoW Random Forest,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+BoW Random Forest,your weekly coolmob tones are ready to download !this weeks new tones include 1 crazy frogaxel f 2 akonlonely 3 black eyeddont p more info in n,1,0,False Negative
+BoW Random Forest,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+BoW Random Forest,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+BoW Random Forest,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+BoW Random Forest,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+BoW Random Forest,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+BoW Random Forest,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+BoW Random Forest,adult 18 content your video will be with you shortly,1,0,False Negative
+BoW Random Forest,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+BoW Random Forest,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+BoW SVM,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+BoW SVM,ringtoneking 84484,1,0,False Negative
+BoW SVM,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+BoW SVM,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+BoW SVM,"themobhit the link to get a premium pink panther game, the new no. 1 from sugababes, a crazy zebra animation or a badass hoody wallpaperall 4 free!",1,0,False Negative
+BoW SVM,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+BoW SVM,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+BoW SVM,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+BoW SVM,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+BoW SVM,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+BoW SVM,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+BoW SVM,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+BoW SVM,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+TF-IDF Naive Bayes,you are now unsubscribed all services. get tons of sexy babes or hunks straight to your phone! go to URLTOKEN no subscriptions.,1,0,False Negative
+TF-IDF Naive Bayes,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+TF-IDF Naive Bayes,talk sexy! make new friends or fall in love in the worlds most discreet text dating service. just text vip to 83110 and see who you could meet.,1,0,False Negative
+TF-IDF Naive Bayes,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+TF-IDF Naive Bayes,ringtoneking 84484,1,0,False Negative
+TF-IDF Naive Bayes,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+TF-IDF Naive Bayes,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+TF-IDF Naive Bayes,"themobhit the link to get a premium pink panther game, the new no. 1 from sugababes, a crazy zebra animation or a badass hoody wallpaperall 4 free!",1,0,False Negative
+TF-IDF Naive Bayes,bloomberg message center 447797706009 why wait? apply for your future URLTOKEN EMAILTOKEN,1,0,False Negative
+TF-IDF Naive Bayes,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+TF-IDF Naive Bayes,"hi babe its jordan, how r u? im home from abroad and lonely, text me back if u wanna chat xxsp EMAILTOKEN text stop to stopcost 150p 08712400603",1,0,False Negative
+TF-IDF Naive Bayes,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+TF-IDF Naive Bayes,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+TF-IDF Naive Bayes,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+TF-IDF Naive Bayes,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+TF-IDF Naive Bayes,marvel mobile play the official ultimate spiderman game £4.50 on ur mobile right now. text spider to 83338 for the game  we ll send u a free 8ball wallpaper,1,0,False Negative
+TF-IDF Naive Bayes,moby pub EMAILTOKEN a £100 high street prize if u know who the new duchess of cornwall will be? txt her first name to EMAILTOKEN stop £1.50 008704050406 sp,1,0,False Negative
+TF-IDF Naive Bayes,get your garden ready for summer with a free selection of summer bulbs and seeds worth £3350 only with the scotsman this saturday. to stop go2 EMAILTOKEN,1,0,False Negative
+TF-IDF Naive Bayes,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+TF-IDF Naive Bayes,"i want some cock! my hubbys away, i need a real man 2 satisfy me. txt wife to 89938 for no strings action. txt stop 2 end, txt rec £1.50ea. otbox 731 la1 7ws.",1,0,False Negative
+TF-IDF Naive Bayes,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+TF-IDF Naive Bayes,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+TF-IDF Naive Bayes,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+TF-IDF Naive Bayes,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+TF-IDF Naive Bayes,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+TF-IDF Naive Bayes,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+TF-IDF Naive Bayes,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+TF-IDF Logistic Regression,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+TF-IDF Logistic Regression,ringtoneking 84484,1,0,False Negative
+TF-IDF Logistic Regression,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+TF-IDF Logistic Regression,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+TF-IDF Logistic Regression,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+TF-IDF Logistic Regression,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+TF-IDF Logistic Regression,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+TF-IDF Logistic Regression,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+TF-IDF Logistic Regression,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+TF-IDF Decision Tree,dear voucher holder 2 claim your 1st class airport lounge passes when using your holiday voucher call 08704439680. when booking quote 1st class x 2,1,0,False Negative
+TF-IDF Decision Tree,ringtoneking 84484,1,0,False Negative
+TF-IDF Decision Tree,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+TF-IDF Decision Tree,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+TF-IDF Decision Tree,sunshine quiz! win a super sony dvd recorder if you canname the capital of australia? text mquiz to 82277. b,1,0,False Negative
+TF-IDF Decision Tree,your unique user id is 1172. for removal send stop to 87239 customer services 08708034412,1,0,False Negative
+TF-IDF Decision Tree,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+TF-IDF Decision Tree,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+TF-IDF Decision Tree,your weekly coolmob tones are ready to download !this weeks new tones include 1 crazy frogaxel f 2 akonlonely 3 black eyeddont p more info in n,1,0,False Negative
+TF-IDF Decision Tree,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+TF-IDF Decision Tree,refused a loan? secured or unsecured? cannot get credit? call free now 0800 195 6669 or text back help  we will!,1,0,False Negative
+TF-IDF Decision Tree,this msg is for your mobile content order it has been resent as previous attempt failed due to network error queries to customersqueriesEMAILTOKEN,1,0,False Negative
+TF-IDF Decision Tree,free msg single? find a partner in your area! 1000s of real people are waiting to chat now!send chat to 62220cncl send stopcs 08717890890£1.50 per msg,1,0,False Negative
+TF-IDF Decision Tree,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+TF-IDF Decision Tree,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+TF-IDF Decision Tree,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+TF-IDF Decision Tree,"you can stop further club tones by replying stop mix see EMAILTOKENenjoy. html for terms. club tones cost gbp4.50week. mfl, po box 1146 mk45 2wt 23",1,0,False Negative
+TF-IDF Decision Tree,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+TF-IDF Decision Tree,adult 18 content your video will be with you shortly,1,0,False Negative
+TF-IDF Decision Tree,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+TF-IDF Random Forest,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+TF-IDF Random Forest,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+TF-IDF Random Forest,ringtoneking 84484,1,0,False Negative
+TF-IDF Random Forest,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+TF-IDF Random Forest,"rock yr chik. get 100s of filthy films xxx pics on yr phone now. rply filth to 69669. saristar ltd, e14 9yt 08701752560. 450p per 5 days. stop2 cancel",1,0,False Negative
+TF-IDF Random Forest,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+TF-IDF Random Forest,bought one ringtone and now getting texts costing 3 pound offering more tones etc,1,0,False Negative
+TF-IDF Random Forest,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+TF-IDF Random Forest,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+TF-IDF Random Forest,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+TF-IDF Random Forest,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+TF-IDF Random Forest,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+TF-IDF Random Forest,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+TF-IDF Random Forest,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+TF-IDF Random Forest,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+TF-IDF Random Forest,adult 18 content your video will be with you shortly,1,0,False Negative
+TF-IDF Random Forest,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+TF-IDF Random Forest,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+TF-IDF SVM,ringtoneking 84484,1,0,False Negative
+TF-IDF SVM,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+TF-IDF SVM,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+TF-IDF SVM,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+TF-IDF SVM,id like to tell you my deepest darkest fantasies. call me 09094646631 just 60pmin. to stop texts call 08712460324 nat rate,1,0,False Negative
+TF-IDF SVM,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+TF-IDF SVM,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+TF-IDF SVM,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+TF-IDF SVM,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+CBOW Logistic Regression,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+CBOW Logistic Regression,ringtoneking 84484,1,0,False Negative
+CBOW Logistic Regression,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+CBOW Logistic Regression,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+CBOW Logistic Regression,"hi babe its jordan, how r u? im home from abroad and lonely, text me back if u wanna chat xxsp EMAILTOKEN text stop to stopcost 150p 08712400603",1,0,False Negative
+CBOW Logistic Regression,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+CBOW Logistic Regression,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+CBOW Logistic Regression,i do not know u and u do not know me. send chat to 86688 now and lets find each other! only 150pmsg rcvd. hgsuite3422landsroww1j6hl ldn. 18 years or over.,1,0,False Negative
+CBOW Logistic Regression,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+CBOW Logistic Regression,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+CBOW Logistic Regression,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+CBOW Logistic Regression,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+CBOW Random Forest,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+CBOW Random Forest,talk sexy! make new friends or fall in love in the worlds most discreet text dating service. just text vip to 83110 and see who you could meet.,1,0,False Negative
+CBOW Random Forest,ringtoneking 84484,1,0,False Negative
+CBOW Random Forest,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+CBOW Random Forest,"latest news! police station toilet stolen, cops have nothing to go on!",1,0,False Negative
+CBOW Random Forest,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+CBOW Random Forest,"hi babe its jordan, how r u? im home from abroad and lonely, text me back if u wanna chat xxsp EMAILTOKEN text stop to stopcost 150p 08712400603",1,0,False Negative
+CBOW Random Forest,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+CBOW Random Forest,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+CBOW Random Forest,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+CBOW Random Forest,"i want some cock! my hubbys away, i need a real man 2 satisfy me. txt wife to 89938 for no strings action. txt stop 2 end, txt rec £1.50ea. otbox 731 la1 7ws.",1,0,False Negative
+CBOW Random Forest,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+CBOW Random Forest,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+CBOW Random Forest,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+CBOW Random Forest,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+CBOW Random Forest,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+CBOW Random Forest,hey i am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,1,0,False Negative
+CBOW Random Forest,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+CBOW Random Forest,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+Skip-gram Logistic Regression,ringtoneking 84484,1,0,False Negative
+Skip-gram Logistic Regression,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+Skip-gram Logistic Regression,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+Skip-gram Logistic Regression,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+Skip-gram Logistic Regression,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+Skip-gram Logistic Regression,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+Skip-gram Logistic Regression,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+Skip-gram Logistic Regression,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative
+Skip-gram Random Forest,"freemsg hey there darling it is been 3 weeks now and no word back! id like some fun you up for it still? tb ok! xxx std chgs to send, £1.50 to rcv",1,0,False Negative
+Skip-gram Random Forest,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls£1minmobsmorelkpobox177hp51fl,1,0,False Negative
+Skip-gram Random Forest,ringtoneking 84484,1,0,False Negative
+Skip-gram Random Forest,sorry i missed your call lets talk when you have the time. i am on 07090201529,1,0,False Negative
+Skip-gram Random Forest,can u get 2 phone now? i wanna chat 2 set up meet call me now on 09096102316 u can cum here 2moro luv jane xx calls£1minmoremobsemspobox45po139wa,1,0,False Negative
+Skip-gram Random Forest,"hi babe its jordan, how r u? im home from abroad and lonely, text me back if u wanna chat xxsp EMAILTOKEN text stop to stopcost 150p 08712400603",1,0,False Negative
+Skip-gram Random Forest,more people are dogging in your area now. call 09090204448 and join like minded guys. why not arrange 1 yourself. theres 1 this evening. a£1.50 minapn ls278bb,1,0,False Negative
+Skip-gram Random Forest,for sale  arsenal dartboard. good condition but no doubles or trebles!,1,0,False Negative
+Skip-gram Random Forest,refused a loan? secured or unsecured? cannot get credit? call free now 0800 195 6669 or text back help  we will!,1,0,False Negative
+Skip-gram Random Forest,email alertfrom jeri stewartsize 2kbsubject lowcost prescripiton drvgsto listen to email call 123,1,0,False Negative
+Skip-gram Random Forest,freemsgfav xmas tones!reply real,1,0,False Negative
+Skip-gram Random Forest,1000s of girls many local 2 u who r virgins 2 this  r ready 2 4fil ur every sexual need. can u 4fil theirs? text cute to 69911£1.50p. m,1,0,False Negative
+Skip-gram Random Forest,"i want some cock! my hubbys away, i need a real man 2 satisfy me. txt wife to 89938 for no strings action. txt stop 2 end, txt rec £1.50ea. otbox 731 la1 7ws.",1,0,False Negative
+Skip-gram Random Forest,xclusiveclubsaisai 2morow 285 soiree speciale zouk with nichols from EMAILTOKEN roses 2 all ladies ! info 0794674629107880867867,1,0,False Negative
+Skip-gram Random Forest,"download as many ringtones as u like no restrictions, 1000s 2 choose. u can even send 2 yr buddys. txt sir to 80082 £3",1,0,False Negative
+Skip-gram Random Forest,romcapspam everyone around should be responding well to your presence since you are so warm and outgoing. you are bringing in a real breath of sunshine.,1,0,False Negative
+Skip-gram Random Forest,"do you realize that in about 40 years, we will have thousands of old ladies running around with tattoos?",1,0,False Negative
+Skip-gram Random Forest,"freemsg hey u, i just got 1 of these videopic fones, reply wild to this txt  ill send u my pics, hurry up im so bored at work xxx 18 150prcvd stop2stop",1,0,False Negative
+Skip-gram Random Forest,hey i am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,1,0,False Negative
+Skip-gram Random Forest,rct thnq adrian for u text. rgds vatian,1,0,False Negative
+Skip-gram Random Forest,"hi ya babe x u 4goten bout me? scammers getting EMAILTOKEN this is a regular vodafone no, if you respond you get further prem rate msgsubscription. other nos used also. beware!",1,0,False Negative

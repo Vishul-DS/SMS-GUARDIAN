@@ -1,0 +1,15 @@
+Model,Search_Method,Best_CV_F1_Score,Best_Parameters
+TF-IDF SVM,GridSearchCV,0.9440870138016795,{'classifier__C': 1}
+TF-IDF Logistic Regression,GridSearchCV,0.9439051252862356,{'classifier__C': 10}
+BoW Logistic Regression,GridSearchCV,0.9393073026651644,{'classifier__C': 100}
+Skip-gram Random Forest,GridSearchCV,0.9373766176793156,"{'max_depth': None, 'min_samples_split': 5, 'n_estimators': 100}"
+BoW Naive Bayes,GridSearchCV,0.9366510081273564,{'classifier__alpha': 1.0}
+TF-IDF Random Forest,RandomizedSearchCV,0.9343330209309592,"{'classifier__n_estimators': 100, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 2, 'classifier__max_depth': 40}"
+BoW Random Forest,RandomizedSearchCV,0.9327535149879912,"{'classifier__n_estimators': 200, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 2, 'classifier__max_depth': 40}"
+BoW SVM,GridSearchCV,0.9272533142949033,{'classifier__C': 0.1}
+TF-IDF Naive Bayes,GridSearchCV,0.926012237860039,{'classifier__alpha': 0.1}
+CBOW Random Forest,GridSearchCV,0.9203529252036878,"{'max_depth': None, 'min_samples_split': 5, 'n_estimators': 200}"
+Skip-gram Logistic Regression,GridSearchCV,0.8908747047043182,{'C': 1}
+TF-IDF Decision Tree,GridSearchCV,0.8345521226902936,"{'classifier__max_depth': 30, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 5}"
+BoW Decision Tree,GridSearchCV,0.8328993957470043,"{'classifier__max_depth': 30, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 2}"
+CBOW Logistic Regression,GridSearchCV,0.8272571692944269,{'C': 10}

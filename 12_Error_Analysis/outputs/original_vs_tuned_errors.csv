@@ -1,0 +1,15 @@
+Model,Original_Errors,Tuned_Errors,Error_Change
+BoW Naive Bayes,22,22,0
+BoW Logistic Regression,16,14,-2
+BoW Decision Tree,36,40,4
+BoW Random Forest,21,19,-2
+BoW SVM,17,15,-2
+TF-IDF Naive Bayes,28,21,-7
+TF-IDF Logistic Regression,21,14,-7
+TF-IDF Decision Tree,45,47,2
+TF-IDF Random Forest,18,16,-2
+TF-IDF SVM,14,14,0
+CBOW Logistic Regression,58,49,-9
+CBOW Random Forest,31,33,2
+Skip-gram Logistic Regression,35,35,0
+Skip-gram Random Forest,23,23,0
